@@ -103,6 +103,17 @@ Classify `persona` per review by voice and content, never by source alone:
   contracts, commission, other restaurants' conduct as a competitor.
 - `unknown`: can't tell (very short/ambiguous review).
 
+**Zero-aspect reviews** (nothing in the text maps to an aspect, e.g.
+"Great", "Love it", "Why not"): these are consumer app-store reviews, so
+default to `diner`. Apply this order:
+1. Partner signal present (running a restaurant, payouts, commission,
+   competitor conduct) -> `partner`.
+2. Text is empty, unparseable, or nonsense with no discernible meaning
+   -> `unknown`.
+3. Otherwise -> `diner`, including bare generic phrases ("Great", "Ok",
+   "Why not", "Love it").
+Having zero aspects is never by itself a reason to pick `unknown`.
+
 ## Edge cases
 - **Sarcasm**: "refund in 24 hours" attached to a 1-star review about a
   slow refund is negative, not a literal positive claim — read sentiment
