@@ -57,12 +57,9 @@ body{
   position:relative;
   background:var(--bg);
   color:var(--ink);
-  /* The same system-font stack apple.com itself uses: resolves to real San
-     Francisco on macOS/iOS, and a sane native fallback everywhere else. SF
-     Pro isn't licensed for embedding as a downloadable web font outside
-     Apple's own platforms, so this (not a hosted .woff2) is the legitimate
-     way to match their typography. */
-  font-family:"Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  /* Sora: geometric, sharp, slightly futuristic; stays legible at light
+     weights. System fonts are the fallback while it loads. */
+  font-family:"Sora", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
   font-weight:300;
 }
 /* Soft, slowly-drifting colour underneath everything - this is what the
@@ -172,7 +169,7 @@ header.bar{
 .theme-toggle[aria-pressed="true"] .theme-toggle-track{background:var(--accent); border-color:var(--accent);}
 .theme-toggle[aria-pressed="true"] .theme-toggle-thumb{transform:translateX(14px); background:#ffffff;}
 .brand h1{
-  font-family:"Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  font-family:"Sora", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
   font-weight:500;
   font-size:21px;
   line-height:1.15;
@@ -183,7 +180,7 @@ header.bar{
 .brand .dot{color:var(--accent);}
 .scope{font-size:12.5px; color:var(--ink-dim); font-variant-numeric:tabular-nums;}
 .scope code{
-  font-family:"IBM Plex Mono", monospace;
+  font-family:"JetBrains Mono", ui-monospace, monospace;
   font-weight:300;
   background:var(--surface-2);
   padding:1px 5px;
