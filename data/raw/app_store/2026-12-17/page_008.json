@@ -1,0 +1,2568 @@
+{
+  "feed": {
+    "author": {
+      "name": {
+        "label": "iTunes Store"
+      },
+      "uri": {
+        "label": "http://www.apple.com/uk/itunes/"
+      }
+    },
+    "entry": [
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1878218569"
+          },
+          "name": {
+            "label": "Shannon Bryson"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-23T10:42:55-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14702130109"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1852869916"
+          },
+          "name": {
+            "label": "Sandy04x"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-23T10:19:12-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14702053181"
+        },
+        "title": {
+          "label": "Easy"
+        },
+        "content": {
+          "label": "Very fast to order and pay",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1474447222"
+          },
+          "name": {
+            "label": "Bellyfood"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-23T10:04:00-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14702002403"
+        },
+        "title": {
+          "label": "The best"
+        },
+        "content": {
+          "label": "Love the food from here, I was a great fan of another kebab shop but when there prices went up and portions got smaller I thought I’d try king kebab and I’m so glad I did, fresh and hot always and you get what you pay for, very great ful for this app so simple to use and previous orders are saved so it’s easy to remember what you had before",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id505950086"
+          },
+          "name": {
+            "label": "djcasey"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-23T09:56:30-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14701977241"
+        },
+        "title": {
+          "label": "Food"
+        },
+        "content": {
+          "label": "I think the format is easy to use and I just love Audrey off Foodhub",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id142943092"
+          },
+          "name": {
+            "label": "Dazbaby"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-23T09:40:12-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14701922743"
+        },
+        "title": {
+          "label": "Super Easy"
+        },
+        "content": {
+          "label": "Always a pleasure quick and easy",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id280002628"
+          },
+          "name": {
+            "label": "Jamie1994:)"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-23T09:24:12-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14701868342"
+        },
+        "title": {
+          "label": "Excellent"
+        },
+        "content": {
+          "label": "Fast and great food. Would recommend. Always friendly",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1339918738"
+          },
+          "name": {
+            "label": "blolee"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-23T08:35:34-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14701698860"
+        },
+        "title": {
+          "label": "Indian"
+        },
+        "content": {
+          "label": "Very good service",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id405822581"
+          },
+          "name": {
+            "label": "andyem01"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-22T12:40:35-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14698475760"
+        },
+        "title": {
+          "label": "Great service"
+        },
+        "content": {
+          "label": "Good food fast service",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id221074210"
+          },
+          "name": {
+            "label": "Boalerhat"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-22T10:43:22-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14698120071"
+        },
+        "title": {
+          "label": "Quick & Easy to use"
+        },
+        "content": {
+          "label": "Always good food at good prices",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1851861558"
+          },
+          "name": {
+            "label": "DON’TTRUSTGAMES"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-22T10:40:56-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14698112341"
+        },
+        "title": {
+          "label": "Kismet kabab house"
+        },
+        "content": {
+          "label": "Good virility of food but need to Bering back chips cheese and beans.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id688415904"
+          },
+          "name": {
+            "label": "Benfica76"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-22T10:17:50-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14698038066"
+        },
+        "title": {
+          "label": "100%"
+        },
+        "content": {
+          "label": "Very nice app easy to navigate understand and easy to order",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id139062364"
+          },
+          "name": {
+            "label": "Marley&lycan"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-22T10:06:11-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14697999981"
+        },
+        "title": {
+          "label": "Several Orders"
+        },
+        "content": {
+          "label": "Always fabulous quality, non greasy and quickly delivered.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id619346209"
+          },
+          "name": {
+            "label": "Miss 4ever"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-22T09:52:20-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14697954709"
+        },
+        "title": {
+          "label": "Really good"
+        },
+        "content": {
+          "label": "Foodhub is great! So much better than just eat!! Fantastic deals!! I love saving money on food!!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1664749829"
+          },
+          "name": {
+            "label": "Niki B 2"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-22T09:37:33-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14697905490"
+        },
+        "title": {
+          "label": "Foods lovely."
+        },
+        "content": {
+          "label": "Great place to go, loads of choice…NICE . !!!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1638737006"
+          },
+          "name": {
+            "label": "Browneye97"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-22T09:02:35-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14697787813"
+        },
+        "title": {
+          "label": "Overall view"
+        },
+        "content": {
+          "label": "Amazing customer service, staff are always kind and supportive, very quick to call if there’s any issues. Delivery is super quick. \nWill always recommend!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id239534099"
+          },
+          "name": {
+            "label": "Lkk3318"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-22T07:43:36-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14697509271"
+        },
+        "title": {
+          "label": "Happy in"
+        },
+        "content": {
+          "label": "After waiting 2 and a half hours for food I ordered on the Foodhub app had to ring the Chinese restaurant to be greeted with are you sure you ordered your food I replied with I have a I’d number to provide that I ordered food after 5 minutes on the phone chasing my order they said It will be with you in 10 minutes. Customer service was all full and the restaurant is only round the corner from my house never again",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id231676475"
+          },
+          "name": {
+            "label": "blowuboys"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-21T11:49:32-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14694349022"
+        },
+        "title": {
+          "label": "Fast fast fast"
+        },
+        "content": {
+          "label": "Really quick prompt service",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id573201028"
+          },
+          "name": {
+            "label": "Nivekrotciv"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-21T10:47:10-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14694148610"
+        },
+        "title": {
+          "label": "Mr Kevin Hawkins"
+        },
+        "content": {
+          "label": "Easy to order on line. Now just waiting to eat my beef burger with chicken strips and chips for my dogs.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id561702579"
+          },
+          "name": {
+            "label": "Sullivv5"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-21T10:17:42-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14694053319"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good experience used in various locations when travelling",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id935042680"
+          },
+          "name": {
+            "label": "willb142"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-20T13:41:46-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14690737572"
+        },
+        "title": {
+          "label": "Burger order"
+        },
+        "content": {
+          "label": "Totally amazing as always and worth every penny don’t go anywhere else",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id204165737"
+          },
+          "name": {
+            "label": "Taylorjay123"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-20T12:18:23-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14690497653"
+        },
+        "title": {
+          "label": "Superb easy to use"
+        },
+        "content": {
+          "label": "Very easy to use",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id505788366"
+          },
+          "name": {
+            "label": "sinkin fast"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-20T11:36:55-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14690369782"
+        },
+        "title": {
+          "label": "Phil Hardy"
+        },
+        "content": {
+          "label": "Great service and always accommodating",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id536959539"
+          },
+          "name": {
+            "label": "Best takeaway"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-20T10:32:39-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14690170259"
+        },
+        "title": {
+          "label": "Best in the area"
+        },
+        "content": {
+          "label": "Delivery normally within 20 minutes. We all order different food & it comes piping hot & tasty….. Every time!!!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1231747823"
+          },
+          "name": {
+            "label": "mickmtr"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-20T10:29:15-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14690159501"
+        },
+        "title": {
+          "label": "Nice food"
+        },
+        "content": {
+          "label": "The food is 100% kfc step back",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1629529560"
+          },
+          "name": {
+            "label": "Maclove1234"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-20T09:10:37-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14689902647"
+        },
+        "title": {
+          "label": "The best"
+        },
+        "content": {
+          "label": "The best fried chicken you ever get love it x",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id29571975"
+          },
+          "name": {
+            "label": "MajorJake"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-20T07:25:08-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14689540918"
+        },
+        "title": {
+          "label": "Another great order"
+        },
+        "content": {
+          "label": "Really easy to use",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id723993144"
+          },
+          "name": {
+            "label": "jjonderx"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-19T18:31:55-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14687581555"
+        },
+        "title": {
+          "label": "Yes mate"
+        },
+        "content": {
+          "label": "I love being able to put on large amounts of weight while at the same time decreasing my levels of social contact. 10/10",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id12064497"
+          },
+          "name": {
+            "label": "ashistheone"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-19T11:41:04-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14686500425"
+        },
+        "title": {
+          "label": "Great app for ordering."
+        },
+        "content": {
+          "label": "Vouchers need to work direct in each takeaways own app made by foodhub, and perhaps the service charge be kept by foodhub for every order and the subscription monthly reduced for takeaways. And insist takeaways upload all their pictures.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1738049521"
+          },
+          "name": {
+            "label": "Works well, sometimes cheaper"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-19T10:17:01-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14686243160"
+        },
+        "title": {
+          "label": "Never had a problem with the app"
+        },
+        "content": {
+          "label": "Some places are cheaper than on other food apps!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1194285425"
+          },
+          "name": {
+            "label": "ally 67"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-19T10:04:03-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14686202228"
+        },
+        "title": {
+          "label": "Food"
+        },
+        "content": {
+          "label": "Came quickly and all was great staff did well",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1093535058"
+          },
+          "name": {
+            "label": "tuggy 1"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-19T08:40:44-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14685931961"
+        },
+        "title": {
+          "label": "Megga meals"
+        },
+        "content": {
+          "label": "Megga food good value couldn’t find better TBH xxxxx",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id939014831"
+          },
+          "name": {
+            "label": "terryjmartin"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-18T11:23:54-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14682620225"
+        },
+        "title": {
+          "label": "More sauce options please"
+        },
+        "content": {
+          "label": "Desperately need the option to request more than one sauce on the meals instead of writing an essay in the comments every time",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id131045924"
+          },
+          "name": {
+            "label": "wandering will"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-18T11:12:07-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14682581785"
+        },
+        "title": {
+          "label": "Great food"
+        },
+        "content": {
+          "label": "Absolutely brilliant food some of the kebab we have tasted delicious. Definitely be going back. , Dave",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id183112528"
+          },
+          "name": {
+            "label": "Treesy gal"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-18T10:44:12-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14682489882"
+        },
+        "title": {
+          "label": "Good Choice"
+        },
+        "content": {
+          "label": "We have been using this for a few months now and nothing could be easier. During the lockdown it gave us the ability to still order our favourites and have anyway from the mainstream usual (KFC Maccy Ds) and are now using local retailers and making new friends.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id113936127"
+          },
+          "name": {
+            "label": "Ecky007"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-18T10:16:23-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14682396404"
+        },
+        "title": {
+          "label": "Improvement needed imo"
+        },
+        "content": {
+          "label": "Could do with a notes section,eg, my wife doesn’t like butter in her jacket Tate but nowhere to say it.. also why do I have to put in my house number every time I use the app?also I think it would be better if more pictures was on the menus instead of just text so it brightens up the app and menus a bit",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id273914112"
+          },
+          "name": {
+            "label": "Panatseya7"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-18T09:40:10-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14682271605"
+        },
+        "title": {
+          "label": "Super"
+        },
+        "content": {
+          "label": "Great food. Thank you 🙏",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id872259720"
+          },
+          "name": {
+            "label": "deanslsater"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-18T08:57:08-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14682120971"
+        },
+        "title": {
+          "label": "Best in town"
+        },
+        "content": {
+          "label": "Simpleh lovleh",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id793843176"
+          },
+          "name": {
+            "label": "uptight brother"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-18T03:04:40-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14680980986"
+        },
+        "title": {
+          "label": "Not the best"
+        },
+        "content": {
+          "label": "I won’t be ordering from Fat Freddie’s in Haverfordwest again the food was sloppy, tasteless and nothing like giros! My advice cook your own food at home and save cash.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1980807314"
+          },
+          "name": {
+            "label": "Nath97C19"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-17T12:58:35-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14678849897"
+        },
+        "title": {
+          "label": "Food"
+        },
+        "content": {
+          "label": "Lovely and very friendly staff",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1616859448"
+          },
+          "name": {
+            "label": "Biglad37"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-17T12:49:54-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14678824304"
+        },
+        "title": {
+          "label": "Better than just eat easy"
+        },
+        "content": {
+          "label": "So easy to use! No rip off fees like just eat! Foodhub is king.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id18194850"
+          },
+          "name": {
+            "label": "MexCowboys"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-17T11:34:44-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14678593095"
+        },
+        "title": {
+          "label": "Easy to order"
+        },
+        "content": {
+          "label": "Easy to order on the website",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id42332237"
+          },
+          "name": {
+            "label": "Benjaflea"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-17T10:39:07-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14678410300"
+        },
+        "title": {
+          "label": "Great and better than Deliveroo"
+        },
+        "content": {
+          "label": "I love the app and supporting local businesses",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1218150236"
+          },
+          "name": {
+            "label": "Anzala khan"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-17T10:19:08-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14678342585"
+        },
+        "title": {
+          "label": "Excellent"
+        },
+        "content": {
+          "label": "I’m very happy when I use food hun for my food Oder they do free home delivery",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id502495589"
+          },
+          "name": {
+            "label": "Hogan1989"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-17T09:46:32-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14678229883"
+        },
+        "title": {
+          "label": "Great but"
+        },
+        "content": {
+          "label": "Great but I never get any offers or money off discounts which I think is quite bad tbh. I spend a lot of money on the app and some discount codes would be good.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id477124011"
+          },
+          "name": {
+            "label": "BigNoWhere17"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-17T09:35:18-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14678190301"
+        },
+        "title": {
+          "label": "Very convenient"
+        },
+        "content": {
+          "label": "No problems so far.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id221756791"
+          },
+          "name": {
+            "label": "Cheeem"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-17T09:16:25-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14678122487"
+        },
+        "title": {
+          "label": "It’s Saturday night"
+        },
+        "content": {
+          "label": "Why not",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id423198387"
+          },
+          "name": {
+            "label": "Timbo 3947"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-17T08:56:31-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14678050339"
+        },
+        "title": {
+          "label": "Cooker broke"
+        },
+        "content": {
+          "label": "Very good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id296856609"
+          },
+          "name": {
+            "label": "#D4NNY#"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-16T12:57:24-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14674725326"
+        },
+        "title": {
+          "label": "Awesome As Usual !!!"
+        },
+        "content": {
+          "label": "Great service, all you want from a take away.\nFriendly service, swift and prompt!!\nThanks Mo 🫶",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1385066050"
+          },
+          "name": {
+            "label": "jobetsy"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-16T12:55:53-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14674721039"
+        },
+        "title": {
+          "label": "Food"
+        },
+        "content": {
+          "label": "Easy to order and nicely priced",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "uri": {
+            "label": "https://itunes.apple.com/gb/reviews/id1003515832"
+          },
+          "name": {
+            "label": "Talos706191"
+          },
+          "label": ""
+        },
+        "updated": {
+          "label": "2026-10-16T09:43:44-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "12.9"
+        },
+        "id": {
+          "label": "14674131539"
+        },
+        "title": {
+          "label": "Andreas"
+        },
+        "content": {
+          "label": "Better than all the other so called apps",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/gb/review?id=1201845916&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-17T03:35:57-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=gb&id=130"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/gb/rss/customerreviews/page=8/id=1201845916/sortby=mostrecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/gb/rss/customerreviews/page=1/id=1201845916/sortby=mostrecent/xml?urlDesc=/customerreviews/page=8/id=1201845916/sortby=mostrecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/gb/rss/customerreviews/page=10/id=1201845916/sortby=mostrecent/xml?urlDesc=/customerreviews/page=8/id=1201845916/sortby=mostrecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/gb/rss/customerreviews/page=7/id=1201845916/sortby=mostrecent/xml?urlDesc=/customerreviews/page=8/id=1201845916/sortby=mostrecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/gb/rss/customerreviews/page=9/id=1201845916/sortby=mostrecent/xml?urlDesc=/customerreviews/page=8/id=1201845916/sortby=mostrecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/gb/rss/customerreviews/page=8/id=1201845916/sortby=mostrecent/json"
+    }
+  }
+}

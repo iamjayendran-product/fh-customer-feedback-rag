@@ -1,0 +1,1505 @@
+[
+ {
+  "review_id": "app_store:14730721613",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Quicker delivery than stated usually"
+   },
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "simple enough to order & pay"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14730780156",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Fantastic ordering process"
+   },
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "great food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14730802415",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14730878794",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Very easy to use"
+   },
+   {
+    "aspect": "Payments & Checkout",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "pay with Apple Pay"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14730987081",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14733996798",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14734238082",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Quick easy to use"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14734239228",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Excellent food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14734304145",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Refunds & Complaint Handling",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "they correct them without hesitation"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14734397912",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14735143832",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Beautiful food every time"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14738308782",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Competitive Comparison",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Far better than the other big ones"
+   },
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Logging on was a doddle"
+   },
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Food is delicious"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14738586145",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14738650514",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Always quick to order"
+   },
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "we love the food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14738657245",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Quick & easy to use"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14738741833",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Delicious"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14739063509",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14739705847",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Pricing, Fees & Promotions",
+    "sentiment": "negative",
+    "severity": 1,
+    "evidence_quote": "Three stars due to fees, delivery and bag charges"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14739785124",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14742779288",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14743074073",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "The app works well and it’s easy to order"
+   },
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "see the progress"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14743465723",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Very easy to use, reliable"
+   },
+   {
+    "aspect": "Refunds & Complaint Handling",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "good customer service"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14743638232",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Refunds & Complaint Handling",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Great customer service"
+   },
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "always on time"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14746336898",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14746479535",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": true,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14746832245",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "quick delivery"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14746943077",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14747171027",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14750662418",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Refunds & Complaint Handling",
+    "sentiment": "negative",
+    "severity": 3,
+    "evidence_quote": "so slow to refund it"
+   },
+   {
+    "aspect": "Competitive Comparison",
+    "sentiment": "negative",
+    "severity": 3,
+    "evidence_quote": "ordering from JustEat from now on"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14750686229",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Great Food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14750750537",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Great food"
+   },
+   {
+    "aspect": "Delivery Driver Conduct",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "nice drivers"
+   },
+   {
+    "aspect": "Pricing, Fees & Promotions",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "decent prices"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14750844746",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Quick and easy to order"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14753590151",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Easy to use"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14754613191",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "great food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14754995509",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "easy and straightforward"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14757615142",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Great food"
+   },
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "early too"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14758308233",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "negative",
+    "severity": 1,
+    "evidence_quote": "Stop defaulting garbage like this to ON."
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14758378325",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Quick and easy process"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14758472419",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Consistently good food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14758477397",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "really tasty gorgeous"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14758618226",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": true,
+  "aspects": [
+   {
+    "aspect": "Pricing, Fees & Promotions",
+    "sentiment": "negative",
+    "severity": 2,
+    "evidence_quote": "not been given the 10% as advertised"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14758667636",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "App easy to use and fast"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14758754950",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Quick and Easy to Use"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14758811523",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Refunds & Complaint Handling",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "the man could not have been more helpful"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14758979622",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "amazing food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14758989678",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14759072146",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14759217466",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "a great app"
+   },
+   {
+    "aspect": "Competitive Comparison",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "stopped using Uber eats & the other apps this is 10x better"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14759428664",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "App is really easy to use"
+   },
+   {
+    "aspect": "Payments & Checkout",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "accepts Apple Pay or card input"
+   },
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "our local place does amazing food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14762357245",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14762435038",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Food is great"
+   },
+   {
+    "aspect": "Delivery Driver Conduct",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "delivery girl"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14762501704",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "navigate the whole site easily"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14762509334",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Decent app"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14762621611",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "negative",
+    "severity": 3,
+    "evidence_quote": "didn’t cook the chicken wings properly"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14762627244",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14762798547",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Order done and ready in 15 minutes"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14762801576",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "just easy to use"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14765755625",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14766402020",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Easy to navigate"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14766591597",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "good food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14766710356",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14767371084",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": true,
+  "aspects": [
+   {
+    "aspect": "Refunds & Complaint Handling",
+    "sentiment": "negative",
+    "severity": 2,
+    "evidence_quote": "customer services who were not helpful"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14770396601",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Thoroughly enjoyed munching my way through it"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14770465188",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14770631576",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14770845909",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14774147755",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14774453791",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14774923924",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "really tasty"
+   },
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "so fast service"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14775281653",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Competitive Comparison",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Load better than Rob dog just eat"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14778199097",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Competitive Comparison",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "beats “just eat “for ease and choices"
+   },
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Great app"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14778218200",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Always fast"
+   },
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "hot"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14778335444",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14778479442",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Best pizza house in the area"
+   },
+   {
+    "aspect": "Delivery Driver Conduct",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "drivers as fast as they can be"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14778554862",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "negative",
+    "severity": 2,
+    "evidence_quote": "Current location disappearing"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14778683181",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Competitive Comparison",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Much better than the big boys in orange or green"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14782348787",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Amazing good food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14782444072",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14782546574",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "always excellent tasing food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14782747501",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": true,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "it’s quick and easy"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14785838266",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Excellent food"
+   },
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "quick delivery"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14785859072",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Easy ordering everything in one place"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14785983734",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Excellent food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14786203037",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Great online food ordering"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14786235959",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14786279012",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "so easy"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14786492371",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "easy to use to order and email confirmation of order"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14786647270",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "negative",
+    "severity": 3,
+    "evidence_quote": "Over 2 hours wait on food"
+   },
+   {
+    "aspect": "Refunds & Complaint Handling",
+    "sentiment": "negative",
+    "severity": 3,
+    "evidence_quote": "all I was offered was £5 voucher"
+   },
+   {
+    "aspect": "Restaurant Listings & Trust",
+    "sentiment": "negative",
+    "severity": 3,
+    "evidence_quote": "pathetic scamming company"
+   },
+   {
+    "aspect": "Competitive Comparison",
+    "sentiment": "negative",
+    "severity": 2,
+    "evidence_quote": "Deliveroo and justeat have actual customer service"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14786677195",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Excellent hot food delivery"
+   },
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "usually quicker than estimated"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14787131580",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "app_store:14790229321",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Fantastic food always"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14790234140",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "top quality food"
+   },
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "top quality delivery service"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14790250168",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "negative",
+    "severity": 1,
+    "evidence_quote": "it still spams me with push messages"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14790273800",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Pricing, Fees & Promotions",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "best prices around"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14790431989",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "I always enjoy the food"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14790491224",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Competitive Comparison",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "better than Just Eat app"
+   },
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "negative",
+    "severity": 1,
+    "evidence_quote": "app asks me to review but then doesn’t submit"
+   },
+   {
+    "aspect": "Refunds & Complaint Handling",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "better method to report if there’s an order / delivery issue"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14790526229",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Easy to use app"
+   },
+   {
+    "aspect": "Pricing, Fees & Promotions",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "can use £5 vouchers"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14790630165",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Absolutely delicious"
+   },
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Quick delivery"
+   },
+   {
+    "aspect": "Pricing, Fees & Promotions",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "great value for money"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14790681421",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Ordering is so easy"
+   }
+  ]
+ },
+ {
+  "review_id": "app_store:14790715647",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Food Quality & Safety",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Always fab food"
+   }
+  ]
+ }
+]

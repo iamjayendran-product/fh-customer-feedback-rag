@@ -1,0 +1,233 @@
+[
+ {
+  "review_id": "google_play:ddc6b5c0-8139-424c-a028-82c19695740d",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "Nothing to moan about"
+   }
+  ]
+ },
+ {
+  "review_id": "google_play:ddf34017-a1f5-4a01-b505-b7e5e0b65a14",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "it's improved tremendously! Great app."
+   }
+  ]
+ },
+ {
+  "review_id": "google_play:de5bfd75-d30e-42fa-9d34-89c7d9e8c9fd",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "quick delivery"
+   }
+  ]
+ },
+ {
+  "review_id": "google_play:ded86952-a89f-40b1-913b-4fd2890c8d82",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "very good easy to use"
+   }
+  ]
+ },
+ {
+  "review_id": "google_play:dedbd86e-c74d-49a4-b3f9-e20fad945e79",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "neutral",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "ok and easy"
+   },
+   {
+    "aspect": "Refunds & Complaint Handling",
+    "sentiment": "negative",
+    "severity": 1,
+    "evidence_quote": "just take forever to reply at times"
+   }
+  ]
+ },
+ {
+  "review_id": "google_play:dfe1a9d9-cae2-4600-b6b6-cffe7c1a34ac",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "google_play:e12b3a44-aae3-44de-9908-0ef3f4961d17",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "positive",
+    "severity": null,
+    "evidence_quote": "very easy and quick"
+   }
+  ]
+ },
+ {
+  "review_id": "google_play:e13a026f-6e65-49ec-808d-8c769a745e29",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "negative",
+    "severity": 3,
+    "evidence_quote": "I just download the app cant even get my location"
+   }
+  ]
+ },
+ {
+  "review_id": "google_play:e6b56abe-67d5-45dc-824f-b7be176aa1e8",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Delivery Time & Tracking",
+    "sentiment": "negative",
+    "severity": 1,
+    "evidence_quote": "Delivery not on time,app needs to be updated on times"
+   }
+  ]
+ },
+ {
+  "review_id": "google_play:e732956d-bc58-4346-b628-39642c3b779a",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Refunds & Complaint Handling",
+    "sentiment": "negative",
+    "severity": 3,
+    "evidence_quote": "CUSTOMER SERVICES HOW WAS THIS POSSIBLE, THEY WAS AS USE AS A CHOCOLATE TEAPOT. UNINSTALLED"
+   },
+   {
+    "aspect": "Payments & Checkout",
+    "sentiment": "negative",
+    "severity": 3,
+    "evidence_quote": "THEN TAKEN THE CASH OUT MY BANK"
+   }
+  ]
+ },
+ {
+  "review_id": "google_play:e75e5ead-467d-402c-b431-ae9925e18fb6",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "Order Accuracy",
+    "sentiment": "negative",
+    "severity": 3,
+    "evidence_quote": "didt deliver full order isn't worth the hassle will delete app"
+   }
+  ]
+ },
+ {
+  "review_id": "google_play:ed40b4a6-0da6-4afe-b4b4-f36b6a915c51",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "negative",
+    "severity": 1,
+    "evidence_quote": "it's more cluttered now"
+   }
+  ]
+ },
+ {
+  "review_id": "google_play:ee05d017-5640-4d28-a9f0-01e2fb45d157",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "google_play:eee02be7-b22b-4a94-91c7-f0543dc7a373",
+  "is_foodhub": true,
+  "persona": "unknown",
+  "overall_sentiment": "neutral",
+  "star_text_mismatch": false,
+  "aspects": []
+ },
+ {
+  "review_id": "google_play:f02d69d5-badc-4658-9897-ab21e5a0b645",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "positive",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "negative",
+    "severity": 1,
+    "evidence_quote": "salad choice needs to be better, I have to choose none as I cannot choose singular salad items"
+   }
+  ]
+ },
+ {
+  "review_id": "google_play:f99dfce6-102a-454a-9f97-a1d93209d30a",
+  "is_foodhub": true,
+  "persona": "diner",
+  "overall_sentiment": "negative",
+  "star_text_mismatch": false,
+  "aspects": [
+   {
+    "aspect": "App Reliability & Usability",
+    "sentiment": "negative",
+    "severity": 1,
+    "evidence_quote": "The app doesn't respect my notification preferences. I switched off promotional notifications and it continues to spam me."
+   }
+  ]
+ }
+]
