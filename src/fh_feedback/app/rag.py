@@ -363,13 +363,17 @@ def _extract_date_range(question: str, today: date | None = None) -> tuple[str |
         return since, until, next_month_first.strftime("%B %Y")
 
     m = _MONTH_RE.search(q)
-    if m:
-        month = _MONTH_LOOKUP[m.group(1).lower()]
+    month = _MONTH_LOOKUP[m.group(1).lower()] if m else _named_month(q)  # typo-tolerant ("deccemeber")
+    if month:
+        year_str = m.group(2) if m else None
+        if not year_str:
+            ym = re.search(r"\b(20\d{2})\b", q)
+            year_str = ym.group(1) if ym else None
         # No year given ("September" alone): assume the most recent
         # occurrence that isn't in the future, not the current calendar
         # year blindly - asked in October about "September" should mean the
         # September just gone, whatever year that falls in.
-        year = int(m.group(2)) if m.group(2) else (today.year if month <= today.month else today.year - 1)
+        year = int(year_str) if year_str else (today.year if month <= today.month else today.year - 1)
         since, until = _month_bounds(year, month)
         return since, until, date(year, month, 1).strftime("%B %Y")
 

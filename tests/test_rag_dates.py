@@ -58,3 +58,12 @@ def test_last_weeks_of_named_month_even_misspelled():
         assert (s, u) == ("2026-09-15", "2026-09-29 23:59:59")
     s, u, _ = rag._extract_date_range("last two weeks of August", TODAY)
     assert (s, u) == ("2026-08-17", "2026-08-31 23:59:59")
+
+
+def test_misspelled_month_name_gets_a_date_filter():
+    today = date(2026, 12, 17)
+    for q in ("Deccemeber performance", "Decmber performance", "how was septemeber"):
+        since, until, _ = rag._extract_date_range(q, today)
+        assert since and until, q
+    assert rag._extract_date_range("Deccemeber performance", today)[0] == "2026-12-01"
+    assert rag._extract_date_range("how is the app doing", today) == (None, None, None)
